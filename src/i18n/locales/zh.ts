@@ -1,0 +1,72 @@
+export default {
+  common: {
+    home: "首页",
+    admin: "后台管理",
+    user: "用户",
+    settings: "设置",
+    loading: "加载中...",
+    actions: "操作",
+    confirm: "确认",
+    cancel: "取消",
+    search: "搜索",
+    welcome: "欢迎回来",
+    logout: "退出登录",
+    language: "语言",
+    refresh: "刷新",
+  },
+  menu: {
+    dashboard: "首页看板",
+    overview: "茶园全景概览",
+    factory: "加工厂实时监控",
+    tasks: "任务待办中心",
+    metrics: "关键指标看板",
+    
+    planting: "茶园种植管理",
+    archives: "茶园档案管理",
+    plan: "农事计划与执行",
+    inputs: "投入品管理",
+    picking: "采摘管理",
+
+    environment: "环境与灾害监测",
+    iot: "物联网数据监测",
+    warning: "灾害预警",
+    surveillance: "视频监控",
+
+    processing: "加工厂管理",
+    purchase: "鲜叶收购管理",
+    production: "加工生产管理",
+    storage: "成品仓储管理",
+
+    quality: "质量追溯与品控",
+    traceability: "全流程追溯",
+    inspection: "品控检验",
+
+    supply: "销售与供应链",
+    orders: "订单管理",
+    logistics: "物流管理",
+
+    analysis: "数据分析与决策",
+    prodAnalysis: "生产分析",
+    qualAnalysis: "品质分析",
+    marketAnalysis: "市场看板",
+
+    system: "系统与权限管理",
+    org: "组织架构管理",
+    devices: "智能设备管理",
+    sysSettings: "系统设置",
+  },
+  dashboard: {
+    totalArea: "茶园总面积",
+    dailyProd: "今日产量",
+    sensors: "在线传感器",
+    pendingTasks: "待办任务",
+    map: "茶园地理分布",
+    weather: "气象状况良好",
+    digitalTwin: "3D 数字孪生茶园",
+    loadingGis: "正在加载 GIS 数据...",
+    taskList: "任务待办中心",
+    pending: "待处理",
+    processing: "进行中",
+    completed: "已完成",
+  }
+};

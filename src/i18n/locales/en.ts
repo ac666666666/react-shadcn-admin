@@ -1,0 +1,72 @@
+export default {
+  common: {
+    home: "Home",
+    admin: "Admin Panel",
+    user: "User",
+    settings: "Settings",
+    loading: "Loading...",
+    actions: "Actions",
+    confirm: "Confirm",
+    cancel: "Cancel",
+    search: "Search",
+    welcome: "Welcome Back",
+    logout: "Logout",
+    language: "Language",
+    refresh: "Refresh",
+  },
+  menu: {
+    dashboard: "Dashboard",
+    overview: "Garden Overview",
+    factory: "Factory Monitor",
+    tasks: "Task Center",
+    metrics: "Key Metrics",
+    
+    planting: "Planting Management",
+    archives: "Garden Archives",
+    plan: "Farming Plan",
+    inputs: "Inputs Management",
+    picking: "Picking Management",
+
+    environment: "Environment Monitor",
+    iot: "IoT Data",
+    warning: "Disaster Warning",
+    surveillance: "Video Surveillance",
+
+    processing: "Factory Management",
+    purchase: "Leaf Purchase",
+    production: "Production",
+    storage: "Storage",
+
+    quality: "Quality Traceability",
+    traceability: "Full Traceability",
+    inspection: "Quality Inspection",
+
+    supply: "Sales & Supply Chain",
+    orders: "Order Management",
+    logistics: "Logistics",
+
+    analysis: "Data Analysis",
+    prodAnalysis: "Production Analysis",
+    qualAnalysis: "Quality Analysis",
+    marketAnalysis: "Market Dashboard",
+
+    system: "System Management",
+    org: "Organization",
+    devices: "Smart Devices",
+    sysSettings: "Settings",
+  },
+  dashboard: {
+    totalArea: "Total Area",
+    dailyProd: "Daily Production",
+    sensors: "Online Sensors",
+    pendingTasks: "Pending Tasks",
+    map: "Geographic Distribution",
+    weather: "Weather Good",
+    digitalTwin: "3D Digital Twin",
+    loadingGis: "Loading GIS Data...",
+    taskList: "Task Center",
+    pending: "Pending",
+    processing: "In Progress",
+    completed: "Completed",
+  }
+};

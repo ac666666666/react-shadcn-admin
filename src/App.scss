@@ -1,0 +1,8 @@
+$primary-color: #ff0000;
+
+.test-scss {
+  color: $primary-color;
+  &:hover {
+    font-weight: bold;
+  }
+}
